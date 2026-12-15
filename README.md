@@ -86,7 +86,13 @@ Abrir el notebook y ejecutar las celdas en orden. Las funciones principales vive
 | `normalizarHartley` | Normalización isotrópica de puntos |
 | `errorReproyeccion` | Error de reproyección en píxeles |
 | `aplicarPOSIT` | Pose iterativa para el caso coplanar |
- 
+
+## Datos
+
+Por derechos del material, las imágenes y archivos de datos del curso no están incluidos en este repositorio (`gs_dataset/`, `calib/`, `futbol/`, `salguero/`, `K.csv`). Para reproducir los resultados, descargalos del material de la materia y colocalos con esta estructura de carpetas.
+
+Lo que sí está incluido son los puntos marcados a mano sobre esas imágenes (`datos_ej3.py`, `datos_ej4.py`, `datos_ej5.py`), con comentarios que indican a qué imagen y a qué punto corresponde cada fila.
+
 ## Referencias
  
 - Z. Zhang, *A flexible new technique for camera calibration*, IEEE TPAMI 22(11), 2000.
